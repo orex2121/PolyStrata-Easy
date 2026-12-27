@@ -1,0 +1,9 @@
+.runtime/
+.cache/
+data/
+Models/
+PolyStrata/
+__pycache__/
+__run-*.bat
+__ModelsFolder--*.bat
+*.pyc
